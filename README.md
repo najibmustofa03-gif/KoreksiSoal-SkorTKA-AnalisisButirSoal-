@@ -1,6 +1,6 @@
 # Sistem Koreksi & Analisis Ujian Otomatis (Hybrid OMR + LLM + Psikometri)
 
-Sistem koreksi otomatis lembar jawab fisika (Pilihan Ganda Biasa, Pilihan Ganda Kompleks, dan Uraian tulisan tangan) dari hasil scan PDF hingga analisis butir soal dan konversi skor relatif model TKA.
+Sistem koreksi otomatis lembar jawab (Pilihan Ganda Biasa, Pilihan Ganda Kompleks, dan Uraian tulisan tangan) dari hasil scan PDF hingga analisis butir soal dan konversi skor relatif model TKA.
 
 Dirancang dengan pendekatan **Hybrid Pipeline**:
 1. **Computer Vision klasik (OpenCV)** untuk membaca gelembung Pilihan Ganda (cepat, deterministik, 100% gratis tanpa kuota API).
