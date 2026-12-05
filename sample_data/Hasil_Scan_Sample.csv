@@ -1,0 +1,11 @@
+ID_Siswa,Nama_File,Paket,No_1,No_2,No_3,No_4,No_5,No_6,No_7,No_8,No_9,No_10,No_11,No_12,No_13,No_14,No_15,No_16,No_17,No_18,No_19,No_20,Nama_Siswa,Kelas,Catatan
+X-3_01,X-3_01.pdf,A,A,"B,C","A,D",D,E,B,C,"A,E",A,D,"B,D",C,"A,C",E,"B,E",A,"C,D",B,D,A,Siswa Contoh 01,X-3,
+X-3_02,X-3_02.pdf,A,A,B,"A,D",D,E,B,C,A,A,D,"B,D",C,"A,C",E,B,A,"C,D",B,D,A,Siswa Contoh 02,X-3,
+X-3_03,X-3_03.pdf,A,A,"B,C",A,D,B,B,C,"A,E",A,D,B,C,"A,C",E,"B,E",A,C,B,D,KOSONG,Siswa Contoh 03,X-3,No20 kosong
+X-3_04,X-3_04.pdf,A,C,B,D,A,E,B,C,E,B,D,"B,D",A,"A,C",E,"B,E",C,C,B,A,A,Siswa Contoh 04,X-3,
+X-3_05,X-3_05.pdf,A,A,"B,C","A,D",D,E,B,RAGU,"A,E",A,D,"B,D",C,"A,C",E,"B,E",A,"C,D",B,D,A,Siswa Contoh 05,X-3,No7: tanda sangat samar
+X-4_01,X-4_01.pdf,B,B,"A,D","C,E",A,C,D,B,"B,D",E,A,"A,C",D,"B,E",B,"A,D",C,"B,C",E,A,D,Siswa Contoh 06,X-4,
+X-4_02,X-4_02.pdf,B,B,A,"C,E",A,C,D,B,"B,D",E,A,A,D,"B,E",B,"A,D",C,"B,C",E,A,D,Siswa Contoh 07,X-4,
+X-4_03,X-4_03.pdf,B,B,"A,D",C,A,C,D,B,B,E,A,"A,C",D,B,B,D,C,B,E,A,D,Siswa Contoh 08,X-4,
+X-4_04,X-4_04.pdf,B,D,"A,D","C,E",B,C,D,A,"B,D",E,C,"A,C",D,"B,E",A,"A,D",C,"B,C",A,B,D,Siswa Contoh 09,X-4,
+X-4_05,X-4_05.pdf,B,B,"A,D","C,E",A,C,D,B,"B,D",E,A,"A,C",D,"B,E",B,"A,D",C,"B,C",E,KOSONG,D,Siswa Contoh 10,X-4,No19 kosong
